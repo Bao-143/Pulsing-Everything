@@ -6,7 +6,7 @@
 using namespace geode::prelude;
 
 namespace {
-    constexpr float BASE_SCALE = 0.8f;
+    constexpr float BASE_SCALE = 1.0f;
     constexpr float PULSE_STRENGTH = 0.5f;
 
     struct SavedScale {
