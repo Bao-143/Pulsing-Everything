@@ -11,6 +11,7 @@
 	"version": "1.0.0",
 	"developer": "Bao143",
 	"description": "Pulse everything, waht did you expect???",
+	"tags": [ "gameplay", "joke" ],
 	"dependencies": {
 		"geode.node-ids": ">=v1.23.3"
 	}
