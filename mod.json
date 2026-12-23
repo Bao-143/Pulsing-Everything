@@ -12,6 +12,10 @@
 	"developer": "Bao143",
 	"description": "Pulse everything, waht did you expect???",
 	"tags": [ "gameplay", "joke" ],
+	"links": {
+        "source": "https://github.com/Bao-143/Pulsing-Everything",
+        "homepage": "https://bao143.alwaysdata.net/"
+    },
 	"dependencies": {
 		"geode.node-ids": ">=v1.23.3"
 	}
