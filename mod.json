@@ -1,0 +1,17 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "bao143.pulsingeverything",
+	"name": "Pulsing Everything",
+	"version": "1.0.0",
+	"developer": "Bao143",
+	"description": "Pulse everything, waht did you expect???",
+	"dependencies": {
+		"geode.node-ids": ">=v1.23.3"
+	}
+}
